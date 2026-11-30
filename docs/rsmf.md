@@ -110,7 +110,6 @@ manifest.
 * [EML](eml.md)
 * [Email Headers](email_headers.md)
 * [SMS](sms.md)
-* [Nuix](nuix_pty_ltd.md)
 
 ## External Links
 
@@ -123,9 +122,9 @@ manifest.
 * [RSMF manifest schema and validator samples](https://github.com/relativitydev/rsmf-validator-samples)
 * [RSMF generation sample](https://github.com/relativitydev/relativity-rsmf-gen-sample)
 * [Processing Short Message Format (RSMF)](https://docs.revealdata.com/docs/processing-short-message-format-rsmf),
-  Reveal documentation
+  by Reveal
 * [Ingest and export RSMF data](https://documentation.nuix.com/en/content/server/general/projects_frameless/Nuix%20Neo%20Solutions/1_two/Ingest-and-export-RSMF-data_43581710.html),
-  Nuix documentation
+  by Nuix
 
 ## Tools
 
