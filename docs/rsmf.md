@@ -1,8 +1,6 @@
 ---
 tags:
   - File Formats
-  - Mobile Forensics
-  - Legal
 ---
 The **Relativity Short Message Format** (**RSMF**) is a file format for short message data, such
 as SMS, chat applications and enterprise messaging, defined by the eDiscovery software vendor
