@@ -322,6 +322,7 @@ aff4:target_period=3
 
 ## External Links
 
+* [DFRWS: AFF4 - Advanced Forensics File Format](https://dfrws.org/aff4/)
 * [AFF4 Standard Documents](https://github.com/aff4/Standard)
 * [Working Group to advance standardization and adoption of AFF4 and AFF4-L](https://github.com/dfrws/aff4-wg)
 * [Extending the Advanced Forensic Format to accommodate Multiple Data Sources, Logical Evidence,
