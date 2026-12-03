@@ -47,6 +47,14 @@ evidence tampering.
 * In the UK: Under the ACPO Principle 3, the chain of custody forms an integral part of the audit
   trail, allowing an independent expert witness to track and replicate every operational stage from
   the crime scene to judicial review.
+* In Brazil: Law 13.964/2019 inserted articles 158-A to 158-F into the Code of Criminal Procedure
+  (CPP), defining the chain of custody as the set of procedures that documents the chronological
+  history of a trace from its recognition to its disposal, in ten stages: recognition, isolation,
+  fixation, collection, packaging, transport, receipt, processing, storage and disposal
+  ([Lei 13.964/2019](https://www.planalto.gov.br/ccivil_03/_ato2019-2022/2019/lei/l13964.htm)).
+  Empirical data on how the Superior Court of Justice (STJ) applies these rules to digital evidence
+  is published quarterly by the [Digital Evidence Observatory](https://byten.com.br/observatorio)
+  (DOI: 10.5281/zenodo.23506880).
 
 ## Paper Logs versus Cryptographic Hashes
 
