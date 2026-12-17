@@ -5,9 +5,6 @@ tags:
   - Commercial Software
   - Windows
 ---
-
-# Softaken
-
 Softaken is a software vendor that develops applications for email
 management, data conversion, backup, recovery, migration, and digital
 forensic examination. Its software catalogue includes applications
