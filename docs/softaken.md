@@ -4,7 +4,6 @@ tags:
   - Tools
   - Commercial Software
   - Windows
-  - Digital Forensics
 ---
 
 # Softaken
