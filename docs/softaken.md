@@ -2,7 +2,7 @@
 tags:
   - Vendor
   - Commercial Software
-  - Email
+  - Email Analysis
   - Windows
 ---
 Softaken is a software vendor that develops commercial applications for email
