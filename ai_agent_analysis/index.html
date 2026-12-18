@@ -1,0 +1,852 @@
+
+<!doctype html>
+<html lang="en" class="no-js">
+  <head>
+    
+      <meta charset="utf-8">
+      <meta name="viewport" content="width=device-width,initial-scale=1">
+      
+      
+      
+      
+      
+      
+        
+      
+      
+      <link rel="icon" href="../assets/images/favicon.png">
+      <meta name="generator" content="mkdocs-1.6.1, mkdocs-material-9.8.3">
+    
+    
+      
+        <title>Ai agent analysis - Forensics Wiki</title>
+      
+    
+    
+      <link rel="stylesheet" href="../assets/stylesheets/main.57a0d79d.min.css">
+      
+      
+
+
+    
+    
+      
+    
+    
+      
+        
+        
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+        <link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Roboto:300,300i,400,400i,700,700i%7CRoboto+Mono:400,400i,700,700i&display=fallback">
+        <style>:root{--md-text-font:"Roboto";--md-code-font:"Roboto Mono"}</style>
+      
+    
+    
+    <script>__md_scope=new URL("..",location),__md_hash=e=>[...e].reduce((e,_)=>(e<<5)-e+_.charCodeAt(0),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+    
+      
+
+    
+    
+  </head>
+  
+  
+    <body dir="ltr">
+  
+    
+    <input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+    <input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+    <label class="md-overlay" for="__drawer"></label>
+    <div data-md-component="skip">
+      
+        
+        <a href="#concepts-and-fundamentals-the-why-and-what" class="md-skip">
+          Skip to content
+        </a>
+      
+    </div>
+    <div data-md-component="announce">
+      
+    </div>
+    
+    
+      
+
+<header class="md-header" data-md-component="header">
+  <nav class="md-header__inner md-grid" aria-label="Header">
+    <a href=".." title="Forensics Wiki" class="md-header__button md-logo" aria-label="Forensics Wiki" data-md-component="logo">
+      
+  
+  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 8a3 3 0 0 0 3-3 3 3 0 0 0-3-3 3 3 0 0 0-3 3 3 3 0 0 0 3 3m0 3.54C9.64 9.35 6.5 8 3 8v11c3.5 0 6.64 1.35 9 3.54 2.36-2.19 5.5-3.54 9-3.54V8c-3.5 0-6.64 1.35-9 3.54"/></svg>
+
+    </a>
+    <label class="md-header__button md-icon" for="__drawer">
+      
+      <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+    </label>
+    <div class="md-header__title" data-md-component="header-title">
+      <div class="md-header__ellipsis">
+        <div class="md-header__topic">
+          <span class="md-ellipsis">
+            Forensics Wiki
+          </span>
+        </div>
+        <div class="md-header__topic" data-md-component="header-topic">
+          <span class="md-ellipsis">
+            
+              Ai agent analysis
+            
+          </span>
+        </div>
+      </div>
+    </div>
+    
+    
+      <script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+    
+    
+    
+      
+      
+        <label class="md-header__button md-icon" for="__search">
+          
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+        </label>
+        <div class="md-search" data-md-component="search" role="dialog">
+  <label class="md-search__overlay" for="__search"></label>
+  <div class="md-search__inner" role="search">
+    <form class="md-search__form" name="search">
+      <input type="text" class="md-search__input" name="query" aria-label="Search" placeholder="Search" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+      <label class="md-search__icon md-icon" for="__search">
+        
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+        
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+      </label>
+      <nav class="md-search__options" aria-label="Search">
+        
+        <button type="reset" class="md-search__icon md-icon" title="Clear" aria-label="Clear" tabindex="-1">
+          
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+        </button>
+      </nav>
+      
+    </form>
+    <div class="md-search__output">
+      <div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+        <div class="md-search-result" data-md-component="search-result">
+          <div class="md-search-result__meta">
+            Initializing search
+          </div>
+          <ol class="md-search-result__list" role="presentation"></ol>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+      
+    
+    
+  </nav>
+  
+</header>
+    
+    <div class="md-container" data-md-component="container">
+      
+      
+        
+          
+            
+<nav class="md-tabs" aria-label="Tabs" data-md-component="tabs">
+  <div class="md-grid">
+    <ul class="md-tabs__list">
+      
+        
+  
+  
+  
+  
+    <li class="md-tabs__item">
+      <a href=".." class="md-tabs__link">
+        
+  
+  
+    
+  
+  Home
+
+      </a>
+    </li>
+  
+
+      
+        
+  
+  
+  
+  
+    <li class="md-tabs__item">
+      <a href="../pillars_of_forensics/" class="md-tabs__link">
+        
+  
+  
+    
+  
+  Pillars of Forensics
+
+      </a>
+    </li>
+  
+
+      
+        
+  
+  
+  
+  
+    <li class="md-tabs__item">
+      <a href="../concepts/" class="md-tabs__link">
+        
+  
+  
+    
+  
+  Concepts
+
+      </a>
+    </li>
+  
+
+      
+        
+  
+  
+  
+  
+    <li class="md-tabs__item">
+      <a href="../community/" class="md-tabs__link">
+        
+  
+  
+    
+  
+  Community
+
+      </a>
+    </li>
+  
+
+      
+        
+  
+  
+  
+  
+    
+    
+      <li class="md-tabs__item">
+        <a href="../contributions_mediawiki/" class="md-tabs__link">
+          
+  
+  
+  Contributions
+
+        </a>
+      </li>
+    
+  
+
+      
+        
+  
+  
+  
+  
+    <li class="md-tabs__item">
+      <a href="../tags/" class="md-tabs__link">
+        
+  
+  
+    
+  
+  Tags
+
+      </a>
+    </li>
+  
+
+      
+    </ul>
+  </div>
+</nav>
+          
+        
+      
+      <main class="md-main" data-md-component="main">
+        <div class="md-main__inner md-grid">
+          
+            
+              
+              <div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+                <div class="md-sidebar__scrollwrap">
+                  <div class="md-sidebar__inner">
+                    
+
+
+  
+
+
+<nav class="md-nav md-nav--primary md-nav--lifted" aria-label="Navigation" data-md-level="0">
+  <label class="md-nav__title" for="__drawer">
+    <a href=".." title="Forensics Wiki" class="md-nav__button md-logo" aria-label="Forensics Wiki" data-md-component="logo">
+      
+  
+  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 8a3 3 0 0 0 3-3 3 3 0 0 0-3-3 3 3 0 0 0-3 3 3 3 0 0 0 3 3m0 3.54C9.64 9.35 6.5 8 3 8v11c3.5 0 6.64 1.35 9 3.54 2.36-2.19 5.5-3.54 9-3.54V8c-3.5 0-6.64 1.35-9 3.54"/></svg>
+
+    </a>
+    Forensics Wiki
+  </label>
+  
+  <ul class="md-nav__list" data-md-scrollfix>
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href=".." class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Home
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../pillars_of_forensics/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Pillars of Forensics
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../concepts/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Concepts
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../community/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Community
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    
+    
+    
+    
+      
+      
+        
+      
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_5" >
+        
+          
+          <label class="md-nav__link" for="__nav_5" id="__nav_5_label" tabindex="0">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Contributions
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_5_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_5">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    Contributions
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../contributions_mediawiki/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    MediaWiki Contributions
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../tags/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Tags
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+  </ul>
+</nav>
+                  </div>
+                </div>
+              </div>
+            
+            
+              
+              <div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+                <div class="md-sidebar__scrollwrap">
+                  <div class="md-sidebar__inner">
+                    
+
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+  
+  
+  
+  
+    <label class="md-nav__title" for="__toc">
+      <span class="md-nav__icon md-icon"></span>
+      Table of contents
+    </label>
+    <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+      
+        <li class="md-nav__item">
+  <a href="#concepts-and-fundamentals-the-why-and-what" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Concepts and Fundamentals: The "Why" and "What"
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#methodologies-and-techniques-the-how" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Methodologies and Techniques: The "How"
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#trajectory-conversation-and-telemetry-log-analysis" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Trajectory, Conversation, and Telemetry Log Analysis
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Trajectory, Conversation, and Telemetry Log Analysis">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#telemetry-correlation-reference" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Telemetry Correlation Reference
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#memory-and-rag-forensics" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Memory and RAG Forensics
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#tools-the-intermediaries" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Tools: The Intermediaries
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#see-also" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        See Also
+      
+    </span>
+  </a>
+  
+</li>
+      
+    </ul>
+  
+</nav>
+                  </div>
+                </div>
+              </div>
+            
+          
+          
+            <div class="md-content" data-md-component="content">
+              
+              <article class="md-content__inner md-typeset">
+                
+                  
+
+  <nav class="md-tags" >
+    
+      
+      
+      
+      
+        <a href="../tags/#tag:analysis-techniques" class="md-tag">Analysis Techniques</a>
+      
+    
+  </nav>
+
+
+
+  <h1>Ai agent analysis</h1>
+
+<p><strong>AI Agent Analysis (or Forensics)</strong> investigates security incidents, unauthorized actions, and
+anomalies inside autonomous AI systems. Unlike traditional software that executes fixed machine
+code, an AI agent relies on natural language reasoning, dynamic tool selection, and probabilistic
+inference.</p>
+<p>Following the <a href="../pillars_of_forensics/">Pillars of Forensics</a>, a defensible investigation separates
+three foundational layers:</p>
+<ul>
+<li>Concepts</li>
+<li>Methodologies</li>
+<li>Tools</li>
+</ul>
+<h2 id="concepts-and-fundamentals-the-why-and-what">Concepts and Fundamentals: The "Why" and "What"</h2>
+<p><strong>Concepts and fundamentals</strong> explain how an AI agent works and how digital evidence behaves inside
+an inference runtime.</p>
+<p>The agentic stack comprises three layers:</p>
+<ul>
+<li><strong>The Harness (Deterministic Wrapper):</strong> Orchestration code (runtime loops, state machines, and
+  permission gates) that parses model outputs and runs external tools. It behaves like standard
+  software and leaves traditional system artifacts.</li>
+<li><strong>The Model (Probabilistic Engine):</strong> The Large Language Model (LLM) acting as a
+  non-deterministic processor. Because outputs depend on weights, temperature settings, and
+  floating-point hardware states, identical inputs rarely produce identical outputs.</li>
+<li><strong>The Context (Volatile Agent Memory):</strong> The active token window serving as working RAM. It
+  stores system instructions, chat history, retrieved documents, and tool outputs. Sliding windows,
+  summarization, and pruning constantly overwrite older state.</li>
+</ul>
+<p>Generative systems also introduce two distinct causal models:</p>
+<ul>
+<li><strong>Semantic Hijacking (Prompt Injection):</strong> Attackers hide instructions inside untrusted data such
+  as emails, web pages, or code repositories. When ingested, the model fails to separate untrusted
+  data from system rules and acts as a confused deputy.</li>
+<li><strong>Multi-Parent Causality:</strong> Conventional systems follow single-parent process trees where Process
+  A spawns Process B. AI agents trigger a single action from multiple simultaneous inputs in the
+  context window, forming a directed acyclic graph (DAG) of influence.</li>
+</ul>
+<h2 id="methodologies-and-techniques-the-how">Methodologies and Techniques: The "How"</h2>
+<p><strong>Methodologies and techniques</strong> adapt standard forensic phases to handle probabilistic outputs and
+volatile token states:</p>
+<ul>
+<li><strong>Identification:</strong> Mapping all components of the agent environment, including orchestration
+  harnesses, Model Context Protocol (MCP) servers, external APIs, vector databases, and data
+  ingestion sources.</li>
+<li><strong>Preservation and Acquisition:</strong> Capturing volatile inference states before pruning occurs.
+  Examiners must collect raw input/output token streams, exact model versions, hyperparameters,
+  system prompts, and vector memory snapshots alongside disk and network captures.</li>
+<li><strong>Examination and Analysis:</strong> Reconstructing intent and execution using specialized techniques:</li>
+<li><em>Prompt Injection Forensics:</em> Tracing data provenance across ingested files to find malicious
+    payloads, decoding hidden text (invisible Unicode, white-on-white fonts, or fake system tags),
+    and checking long-term memory for persistent poisoning.</li>
+<li><em>Multi-Parent Forensics:</em> Building causal DAGs to see how multiple inputs, such as a user
+    prompt, a policy document, an external webhook, and a sub-agent response, combined to trigger
+    an action. In multi-agent systems, this tracks cross-agent contagion from low-privilege workers
+    to high-privilege orchestrators.</li>
+<li><em>Tool-Call and Blast-Radius Auditing:</em> Matching tool-selection tokens from the model against
+    deterministic harness logs to verify which actions actually ran versus what the model only
+    planned.</li>
+<li><em>Semantic Timeline Reconstruction:</em> Aligning inference events with network and filesystem
+    timestamps while documenting visibility gaps caused by context truncation.</li>
+<li><strong>Reporting:</strong> Documenting findings objectively while separating deterministic harness execution
+  from probabilistic model reasoning, noting any limits on exact replayability.</li>
+</ul>
+<h2 id="trajectory-conversation-and-telemetry-log-analysis">Trajectory, Conversation, and Telemetry Log Analysis</h2>
+<p>Reconstructing an incident requires correlating semantic records (what the model saw and reasoned)
+with system telemetry (what the infrastructure executed):</p>
+<ul>
+<li><strong>Agent Trajectories (Execution Traces):</strong> Step-by-step decision loops recorded as <code>Thought -&gt;
+  Action -&gt; Observation</code> spans. Trajectories show the exact reasoning step where an agent's goal
+  shifted and help separate benign hallucinations from external injections.</li>
+<li><strong>Conversation and Message Histories:</strong> Raw multi-turn message arrays (<code>system</code>, <code>user</code>,
+  <code>assistant</code>, and <code>tool</code> roles) preserve the exact prompt state sent at each turn. Unlike
+  user-facing chat logs, raw API payloads expose hidden system prompts and unrendered tool outputs
+  containing obfuscated directives.</li>
+<li><strong>Tool Execution and MCP Logs:</strong> Deterministic logs from the harness, MCP servers, and sandboxes
+  capture exact arguments, exit codes, and standard output. Comparing model tool requests against
+  harness execution logs reveals whether commands were blocked, altered, or run.</li>
+<li><strong>Infrastructure and Egress Logs:</strong> Host, API gateway, and network records (DNS queries, HTTP
+  proxy logs, cloud audit trails, and container filesystem diffs) act as objective ground truth. When
+  context pruning truncates semantic logs or an agent alters its own workspace, infrastructure
+  telemetry confirms the real blast radius.</li>
+</ul>
+<h3 id="telemetry-correlation-reference">Telemetry Correlation Reference</h3>
+<ul>
+<li><strong>Agent Trajectories:</strong> Reveals intermediate reasoning and goal drift; blind to silent context
+  truncation and unlogged model weights.</li>
+<li><strong>Raw API Message Logs:</strong> Reveals exact token inputs, system prompts, and hidden injection
+  strings; blind to whether requested tool calls actually executed.</li>
+<li><strong>Harness and MCP Logs:</strong> Reveals concrete command parameters, permission checks, and exit codes;
+  blind to upstream semantic manipulation inside the LLM.</li>
+<li><strong>Network and Host Logs:</strong> Reveals actual external connections, file writes, and data
+  exfiltration; blind to the natural language intent behind the traffic.</li>
+</ul>
+<h2 id="memory-and-rag-forensics">Memory and RAG Forensics</h2>
+<p>When agents use Retrieval-Augmented Generation (RAG) or persistent memory stores, compromise can
+survive across sessions:</p>
+<ul>
+<li><strong>Vector Database Auditing:</strong> Inspecting embedding collections, chunk metadata, and ingestion
+  timestamps to identify poisoned documents injected into knowledge bases.</li>
+<li><strong>Similarity Score Reconstruction:</strong> Re-running query embeddings against historical database
+  snapshots to verify why a malicious chunk ranked high enough to enter the context window.</li>
+<li><strong>Persistent Profile Inspection:</strong> Auditing user preference files, episodic memory summaries, and
+  dynamic system prompt extensions for unauthorized rules added by prior injections.</li>
+</ul>
+<h2 id="tools-the-intermediaries">Tools: The Intermediaries</h2>
+<p><strong>Tools</strong> capture and parse agentic telemetry across the runtime stack:</p>
+<ul>
+<li><strong>Harness Observability Frameworks:</strong> OpenTelemetry collectors and tracing suites inside the
+  orchestration layer that record spans, latencies, and token payloads.</li>
+<li><strong>API and MCP Proxy Loggers:</strong> Middleware interceptors that capture raw JSON traffic between the
+  model, harness, and external tool servers.</li>
+<li><strong>Immutable Audit Vaults:</strong> Append-only log storage isolated from the agent's write permissions
+  to maintain tamper-evident records.</li>
+<li><strong>Token and Embedding Inspectors:</strong> Utilities that inspect raw tokenization boundaries, detect
+  hidden character encodings, and query vector stores at specific timestamps.</li>
+</ul>
+<h2 id="see-also">See Also</h2>
+<ul>
+<li><a href="../chain_of_custody/">Chain of Custody</a></li>
+<li><a href="../cloud_forensics/">Cloud Forensics</a></li>
+<li><a href="../memory_analysis/">Memory Analysis</a></li>
+<li><a href="../pillars_of_forensics/">Pillars of Forensics</a></li>
+<li><a href="../timeline_analysis/">Timeline Analysis</a></li>
+</ul>
+
+
+
+
+
+
+
+  
+  
+
+
+
+
+
+
+                
+              </article>
+            </div>
+          
+          
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+        </div>
+        
+      </main>
+      
+        <footer class="md-footer">
+  
+  <div class="md-footer-meta md-typeset">
+    <div class="md-footer-meta__inner md-grid">
+      <div class="md-copyright">
+  
+  
+    Made with
+    <a href="https://squidfunk.github.io/mkdocs-material/" target="_blank" rel="noopener">
+      Material for MkDocs
+    </a>
+  
+</div>
+      
+    </div>
+  </div>
+</footer>
+      
+    </div>
+    <div class="md-dialog" data-md-component="dialog">
+      <div class="md-dialog__inner md-typeset"></div>
+    </div>
+    
+    
+    
+      
+      
+      <script id="__config" type="application/json">{"annotate": null, "base": "..", "features": ["navigation.tabs", "navigation.sections"], "search": "../assets/javascripts/workers/search.a7633da7.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
+    
+    
+      <script src="../assets/javascripts/bundle.a5f9d56c.min.js"></script>
+      
+    
+  </body>
+</html>
