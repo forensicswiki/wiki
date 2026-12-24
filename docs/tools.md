@@ -89,12 +89,20 @@ encrypted containers, viewing and analyzing evidence.
 [ILook Investigator](ilook.md) by Elliot Spencer and
 U.S. Dept of Treasury, Internal Revenue Service - Criminal Investigation (IRS)
 
+
 Internet Evidence Finder (IEF) by [Magnet Forensics](https://www.magnetforensics.com/)
 
 Mercury Indexer by [MicroForensics, Inc.](http://www.microforensics.com/)
 
 [Nuix Desktop](nuix_desktop.md) by [Nuix Pty Ltd](nuix_pty_ltd.md)
 <https://www.nuix.com/>
+
+
+[WholeClear Investigator](wholeclear.md)
+
+A Windows-based email forensic examination application for registering
+evidence, examining email messages and headers, searching indexed content,
+analyzing communication relationships, and generating investigation reports.
 
 [OSForensics](https://www.osforensics.com/) by PassMark Software Pty Ltd
 
