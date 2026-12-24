@@ -7,6 +7,8 @@ tags:
   - Windows
 ---
 
+**Note:** WholeClear's other products are primarily intended for email administration and data management, including mailbox conversion, email migration, backup, recovery, duplicate removal, attachment extraction, and contact management. They should not automatically be considered forensic examination or acquisition tools. Their suitability for forensic workflows depends on their handling of original evidence, metadata preservation, and the ability to validate processing results.
+
 WholeClear develops commercial software for email management, mailbox conversion, backup, recovery, migration, and digital information processing.
 
 Its product range includes utilities for working with email formats, mailbox data, cloud email services, and digital evidence.
@@ -125,8 +127,6 @@ WholeClear also develops commercial applications for:
 * Microsoft 365 and IMAP mailbox migration.
 * Email backup and data extraction.
 * Contact management and duplicate removal.
-
-These products are primarily intended for email administration and data management. They should not automatically be considered forensic examination or acquisition tools.
 
 When using conversion, recovery, or migration applications in forensic workflows, investigators should assess whether the operations preserve original message content, headers, timestamps, attachments, and mailbox structures.
 
