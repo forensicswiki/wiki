@@ -4,26 +4,25 @@ tags:
   - Database
   - Vendor
 ---
-DBConvert is a software vendor that makes database migration and replication tools. It also
-publishes free viewers for database files that run in a web browser. In digital forensics the
-SQL Server viewer can be used for a first look at the tables of a database file or backup when
-no SQL Server installation is available.
+DBConvert is a software vendor that makes database migration and replication tools. It also has
+a free online viewer for Microsoft SQL Server files. The viewer is a web page: there is nothing
+to install, and the file is read in the browser and not uploaded. In digital forensics it can be
+used for a first look at the tables of a database file or backup when no Microsoft SQL Server
+installation is available.
 
 ## Products
-
-* [SQL Server Viewer](#sql-server-viewer)
 
 ### SQL Server Viewer
 
 The SQL Server Viewer is a free web application that reads Microsoft SQL Server data files (MDF
-and NDF) and full backups (BAK) without SQL Server. The file is read inside the browser tab and
-is not uploaded. It opens files read-only.
+and NDF) and full backups (BAK) without Microsoft SQL Server. The file is read inside
+the browser tab and is not uploaded. It opens files read-only.
 
 #### Supported input
 
-* MDF files of SQL Server 2005 to 2025, with their NDF files.
-* Full backups, compressed or not, also split into parts. Tested from SQL Server 2008 R2,
-  compressed backups from SQL Server 2012.
+* MDF files of Microsoft SQL Server 2005 to 2025, with their NDF files.
+* Full backups, compressed or not, also split into parts. Tested from Microsoft SQL Server
+  2008 R2, compressed backups from Microsoft SQL Server 2012.
 * Tables, their columns, types and keys. The text of views, stored procedures, functions and
   triggers is shown but not executed.
 * Results can be exported as CSV, JSON or Parquet. Without a paid plan an export holds the
