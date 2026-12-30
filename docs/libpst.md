@@ -17,12 +17,14 @@ There appear to be two versions of libpst available.
 Convert every folder to MBOX, including deleted items:
 
 ```bash
+mkdir out
 readpst -r -D -o out archive.pst
 ```
 
 Write every email as its own EML file, without parallel jobs:
 
 ```bash
+mkdir out
 readpst -e -D -j 0 -o out archive.pst
 ```
 
