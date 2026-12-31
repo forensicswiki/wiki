@@ -6,7 +6,7 @@ tags:
   - Windows
 ---
 
-**Note:** WholeClear's other products are primarily intended for email
+Note that WholeClear's other products are primarily intended for email
 administration and data management, including mailbox conversion, email
 migration, backup, recovery, duplicate removal, attachment extraction, and
 contact management.
