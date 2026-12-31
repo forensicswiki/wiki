@@ -98,9 +98,9 @@ Mercury Indexer by [MicroForensics, Inc.](http://www.microforensics.com/)
 
 [WholeClear Investigator](wholeclear.md)
 
-A Windows-based email forensic examination application for registering
-evidence, examining email messages and headers, searching indexed content,
-analyzing communication relationships, and generating investigation reports.
+A Windows-based email examination application for registering evidence,
+examining email messages and headers, searching indexed content, analyzing
+communication relationships, and generating investigation reports.
 
 [OSForensics](https://www.osforensics.com/) by PassMark Software Pty Ltd
 
