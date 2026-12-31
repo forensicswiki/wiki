@@ -7,9 +7,8 @@ tags:
 LocalPSTtoPDF is a software vendor with one product of the same name: a web application that
 opens Microsoft Outlook PST, OST and MSG files and EML or MBOX mail and converts the messages to
 PDF. The application is a web page: there is nothing to install, and the files are read in the
-browser and not uploaded. In digital forensics it can be used for a first look at a mailbox when
-no Microsoft Outlook installation is available, and to produce Bates-numbered PDF review copies of
-selected messages.
+browser and not uploaded. It can be used to look at a mailbox when no Microsoft Outlook
+installation is available, and to produce Bates-numbered PDF review copies of selected messages.
 
 ## Products
 
@@ -19,8 +18,7 @@ LocalPSTtoPDF is a commercial web application. The files are read inside the bro
 not uploaded; after the page has loaded, an export can also be run with the network switched off.
 Opening, browsing, reading and searching are free, with no limit and no account. Without a paid
 licence an export holds at most 3 messages, and 2 exports are allowed per week in the same
-browser. A one-time pass lifts both limits: USD 19 for 7 days, USD 49 for 90 days or USD 99 for a
-year. The pass is a licence, not a service: the files stay in the browser with or without it.
+browser. The pass is a licence, not a service: the files stay in the browser with or without it.
 
 #### Supported input
 
