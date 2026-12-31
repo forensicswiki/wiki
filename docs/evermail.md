@@ -6,8 +6,8 @@ tags:
 ---
 Evermail is a service from Ludoitte Oy, a company in Finland, for searching old email archives. It
 has two free tools that read Microsoft Outlook PST and OST files and [MBOX](mbox.md) files on the
-examiner's own computer, and a paid hosted archive. In digital forensics the free tools can be used
-for a first look at a mail file when Microsoft Outlook is not available.
+examiner's own computer, and a paid hosted archive. The tools can be used to look at a mail file
+when Microsoft Outlook is not available.
 
 ## Products
 
