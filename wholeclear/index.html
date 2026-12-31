@@ -1,0 +1,938 @@
+
+<!doctype html>
+<html lang="en" class="no-js">
+  <head>
+    
+      <meta charset="utf-8">
+      <meta name="viewport" content="width=device-width,initial-scale=1">
+      
+      
+      
+      
+      
+      
+        
+      
+      
+      <link rel="icon" href="../assets/images/favicon.png">
+      <meta name="generator" content="mkdocs-1.6.1, mkdocs-material-9.8.3">
+    
+    
+      
+        <title>Wholeclear - Forensics Wiki</title>
+      
+    
+    
+      <link rel="stylesheet" href="../assets/stylesheets/main.57a0d79d.min.css">
+      
+      
+
+
+    
+    
+      
+    
+    
+      
+        
+        
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+        <link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Roboto:300,300i,400,400i,700,700i%7CRoboto+Mono:400,400i,700,700i&display=fallback">
+        <style>:root{--md-text-font:"Roboto";--md-code-font:"Roboto Mono"}</style>
+      
+    
+    
+    <script>__md_scope=new URL("..",location),__md_hash=e=>[...e].reduce((e,_)=>(e<<5)-e+_.charCodeAt(0),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+    
+      
+
+    
+    
+  </head>
+  
+  
+    <body dir="ltr">
+  
+    
+    <input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+    <input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+    <label class="md-overlay" for="__drawer"></label>
+    <div data-md-component="skip">
+      
+        
+        <a href="#products" class="md-skip">
+          Skip to content
+        </a>
+      
+    </div>
+    <div data-md-component="announce">
+      
+    </div>
+    
+    
+      
+
+<header class="md-header" data-md-component="header">
+  <nav class="md-header__inner md-grid" aria-label="Header">
+    <a href=".." title="Forensics Wiki" class="md-header__button md-logo" aria-label="Forensics Wiki" data-md-component="logo">
+      
+  
+  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 8a3 3 0 0 0 3-3 3 3 0 0 0-3-3 3 3 0 0 0-3 3 3 3 0 0 0 3 3m0 3.54C9.64 9.35 6.5 8 3 8v11c3.5 0 6.64 1.35 9 3.54 2.36-2.19 5.5-3.54 9-3.54V8c-3.5 0-6.64 1.35-9 3.54"/></svg>
+
+    </a>
+    <label class="md-header__button md-icon" for="__drawer">
+      
+      <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+    </label>
+    <div class="md-header__title" data-md-component="header-title">
+      <div class="md-header__ellipsis">
+        <div class="md-header__topic">
+          <span class="md-ellipsis">
+            Forensics Wiki
+          </span>
+        </div>
+        <div class="md-header__topic" data-md-component="header-topic">
+          <span class="md-ellipsis">
+            
+              Wholeclear
+            
+          </span>
+        </div>
+      </div>
+    </div>
+    
+    
+      <script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+    
+    
+    
+      
+      
+        <label class="md-header__button md-icon" for="__search">
+          
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+        </label>
+        <div class="md-search" data-md-component="search" role="dialog">
+  <label class="md-search__overlay" for="__search"></label>
+  <div class="md-search__inner" role="search">
+    <form class="md-search__form" name="search">
+      <input type="text" class="md-search__input" name="query" aria-label="Search" placeholder="Search" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+      <label class="md-search__icon md-icon" for="__search">
+        
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+        
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+      </label>
+      <nav class="md-search__options" aria-label="Search">
+        
+        <button type="reset" class="md-search__icon md-icon" title="Clear" aria-label="Clear" tabindex="-1">
+          
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+        </button>
+      </nav>
+      
+    </form>
+    <div class="md-search__output">
+      <div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+        <div class="md-search-result" data-md-component="search-result">
+          <div class="md-search-result__meta">
+            Initializing search
+          </div>
+          <ol class="md-search-result__list" role="presentation"></ol>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+      
+    
+    
+  </nav>
+  
+</header>
+    
+    <div class="md-container" data-md-component="container">
+      
+      
+        
+          
+            
+<nav class="md-tabs" aria-label="Tabs" data-md-component="tabs">
+  <div class="md-grid">
+    <ul class="md-tabs__list">
+      
+        
+  
+  
+  
+  
+    <li class="md-tabs__item">
+      <a href=".." class="md-tabs__link">
+        
+  
+  
+    
+  
+  Home
+
+      </a>
+    </li>
+  
+
+      
+        
+  
+  
+  
+  
+    <li class="md-tabs__item">
+      <a href="../pillars_of_forensics/" class="md-tabs__link">
+        
+  
+  
+    
+  
+  Pillars of Forensics
+
+      </a>
+    </li>
+  
+
+      
+        
+  
+  
+  
+  
+    <li class="md-tabs__item">
+      <a href="../concepts/" class="md-tabs__link">
+        
+  
+  
+    
+  
+  Concepts
+
+      </a>
+    </li>
+  
+
+      
+        
+  
+  
+  
+  
+    <li class="md-tabs__item">
+      <a href="../community/" class="md-tabs__link">
+        
+  
+  
+    
+  
+  Community
+
+      </a>
+    </li>
+  
+
+      
+        
+  
+  
+  
+  
+    
+    
+      <li class="md-tabs__item">
+        <a href="../contributions_mediawiki/" class="md-tabs__link">
+          
+  
+  
+  Contributions
+
+        </a>
+      </li>
+    
+  
+
+      
+        
+  
+  
+  
+  
+    <li class="md-tabs__item">
+      <a href="../tags/" class="md-tabs__link">
+        
+  
+  
+    
+  
+  Tags
+
+      </a>
+    </li>
+  
+
+      
+    </ul>
+  </div>
+</nav>
+          
+        
+      
+      <main class="md-main" data-md-component="main">
+        <div class="md-main__inner md-grid">
+          
+            
+              
+              <div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+                <div class="md-sidebar__scrollwrap">
+                  <div class="md-sidebar__inner">
+                    
+
+
+  
+
+
+<nav class="md-nav md-nav--primary md-nav--lifted" aria-label="Navigation" data-md-level="0">
+  <label class="md-nav__title" for="__drawer">
+    <a href=".." title="Forensics Wiki" class="md-nav__button md-logo" aria-label="Forensics Wiki" data-md-component="logo">
+      
+  
+  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 8a3 3 0 0 0 3-3 3 3 0 0 0-3-3 3 3 0 0 0-3 3 3 3 0 0 0 3 3m0 3.54C9.64 9.35 6.5 8 3 8v11c3.5 0 6.64 1.35 9 3.54 2.36-2.19 5.5-3.54 9-3.54V8c-3.5 0-6.64 1.35-9 3.54"/></svg>
+
+    </a>
+    Forensics Wiki
+  </label>
+  
+  <ul class="md-nav__list" data-md-scrollfix>
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href=".." class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Home
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../pillars_of_forensics/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Pillars of Forensics
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../concepts/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Concepts
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../community/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Community
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    
+    
+    
+    
+      
+      
+        
+      
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_5" >
+        
+          
+          <label class="md-nav__link" for="__nav_5" id="__nav_5_label" tabindex="0">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Contributions
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_5_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_5">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    Contributions
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../contributions_mediawiki/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    MediaWiki Contributions
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../tags/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Tags
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+  </ul>
+</nav>
+                  </div>
+                </div>
+              </div>
+            
+            
+              
+              <div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+                <div class="md-sidebar__scrollwrap">
+                  <div class="md-sidebar__inner">
+                    
+
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+  
+  
+  
+  
+    <label class="md-nav__title" for="__toc">
+      <span class="md-nav__icon md-icon"></span>
+      Table of contents
+    </label>
+    <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+      
+        <li class="md-nav__item">
+  <a href="#products" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Products
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Products">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#wholeclear-investigator-10" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        WholeClear Investigator 1.0
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="WholeClear Investigator 1.0">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#features" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Features
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#supported-formats" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Supported Formats
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#forensic-applicability" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Forensic Applicability
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#limitations-and-forensic-considerations" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Limitations and Forensic Considerations
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#system-requirements-and-licensing" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        System Requirements and Licensing
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#other-products" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Other Products
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#external-links" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        External Links
+      
+    </span>
+  </a>
+  
+</li>
+      
+    </ul>
+  
+</nav>
+                  </div>
+                </div>
+              </div>
+            
+          
+          
+            <div class="md-content" data-md-component="content">
+              
+              <article class="md-content__inner md-typeset">
+                
+                  
+
+  <nav class="md-tags" >
+    
+      
+      
+      
+      
+        <a href="../tags/#tag:commercial-software" class="md-tag">Commercial Software</a>
+      
+    
+      
+      
+      
+      
+        <a href="../tags/#tag:email-analysis" class="md-tag">Email Analysis</a>
+      
+    
+      
+      
+      
+      
+        <a href="../tags/#tag:vendor" class="md-tag">Vendor</a>
+      
+    
+      
+      
+      
+      
+        <a href="../tags/#tag:windows" class="md-tag">Windows</a>
+      
+    
+  </nav>
+
+
+
+  <h1>Wholeclear</h1>
+
+<p>Note that WholeClear's other products are primarily intended for email
+administration and data management, including mailbox conversion, email
+migration, backup, recovery, duplicate removal, attachment extraction, and
+contact management.</p>
+<p>They should not automatically be considered forensic examination or
+acquisition tools. Their suitability for forensic workflows depends on
+their handling of original evidence, metadata preservation, and the ability
+to validate processing results.</p>
+<p>WholeClear develops commercial software for email management, mailbox
+conversion, backup, recovery, migration, and digital information processing.</p>
+<p>Its product range includes utilities for working with email formats,
+mailbox data, cloud email services, and digital evidence.</p>
+<h2 id="products">Products</h2>
+<h3 id="wholeclear-investigator-10">WholeClear Investigator 1.0</h3>
+<p>WholeClear Investigator is a Windows-based application designed for email
+forensic examination, eDiscovery, and digital evidence review. It provides
+a case-based workspace for examining email files, searching indexed content,
+reviewing message headers and attachments, analyzing communication
+relationships, and exporting examination results.</p>
+<h4 id="features">Features</h4>
+<p>The vendor documents the following capabilities:</p>
+<ul>
+<li>Case management and evidence registration.</li>
+<li>SHA-256 hash generation and verification.</li>
+<li>Email examination, including message content, headers, and attachments.</li>
+<li>Search across indexed email messages, attachments, and extracted text.</li>
+<li>Advanced search using Boolean operators, exact phrases, wildcards,
+  proximity searches, regular expressions, and fuzzy matching.</li>
+<li>Examination of HTML, MIME, RTF, URLs, IP addresses, and raw email data
+  where supported.</li>
+<li>OCR-based text extraction from supported images and documents.</li>
+<li>Communication analysis and sender/recipient activity review.</li>
+<li>Email timeline examination.</li>
+<li>Processing logs, audit records, and error tracking.</li>
+<li>Evidence export and investigation report generation.</li>
+</ul>
+<h4 id="supported-formats">Supported Formats</h4>
+<p>The documented email formats include:</p>
+<ul>
+<li>PST</li>
+<li>OST</li>
+<li>EML</li>
+<li>EMLX</li>
+<li>MSG</li>
+<li>MBOX</li>
+</ul>
+<p>Additional supported evidence formats include:</p>
+<ul>
+<li>PDF</li>
+<li>DOCX</li>
+<li>XLSX</li>
+<li>PPTX</li>
+<li>DOC</li>
+<li>XLS</li>
+<li>PPT</li>
+<li>JPG</li>
+<li>JPEG</li>
+<li>PNG</li>
+<li>GIF</li>
+<li>WEBP</li>
+<li>BMP</li>
+<li>TIF</li>
+<li>TIFF</li>
+</ul>
+<p>The application also supports certain archive formats, including TGZ,
+TAR.GZ, ZIP, and NUPKG.</p>
+<p>NSF examination requires an installed HCL Notes or IBM Notes client with
+the required integration. Its support is best effort and parser dependent.</p>
+<p>Processing capabilities vary by format. In particular, OST and NSF
+processing may depend on file characteristics and installed integrations.
+Adding a file does not guarantee that all its contents will be successfully
+indexed.</p>
+<h4 id="forensic-applicability">Forensic Applicability</h4>
+<p>WholeClear Investigator may be useful in email-focused digital forensic
+investigations and eDiscovery workflows.</p>
+<p>Its forensic relevance includes:</p>
+<ul>
+<li><strong>Evidence integrity:</strong> SHA-256 hashing provides a means of checking
+  whether evidence files have changed between verification points.</li>
+<li><strong>Email examination:</strong> Reviewing message content, headers, sender and
+  recipient information, and attachments can assist in identifying
+  relevant evidence.</li>
+<li><strong>Evidence searching:</strong> Advanced search and indexing can help locate
+  relevant messages and extracted content across supported email files.</li>
+<li><strong>Communication analysis:</strong> Relationship graphs and sender/recipient
+  activity can help identify communication patterns for further
+  investigation.</li>
+<li><strong>Timeline examination:</strong> Reviewing available email activity in
+  chronological order can assist in investigating events.</li>
+<li><strong>Evidence documentation:</strong> Processing logs, notes, hash records, and
+  reports can help document examination activities.</li>
+<li><strong>Evidence export:</strong> Exporting selected files and associated information
+  can support further examination and reporting.</li>
+</ul>
+<p>These capabilities make the application potentially useful as an email
+examination and evidence review tool, rather than a complete digital
+forensic investigation platform.</p>
+<h4 id="limitations-and-forensic-considerations">Limitations and Forensic Considerations</h4>
+<p>WholeClear Investigator should be evaluated against the requirements of
+each investigation. Its documented capabilities do not establish that
+every forensic examination requirement is satisfied.</p>
+<p>Important considerations include:</p>
+<ul>
+<li>SHA-256 hash verification helps identify changes but does not
+  independently establish evidence authenticity or provenance.</li>
+<li>Communication graphs and message counts do not prove the identity,
+  intentions, or involvement of individuals.</li>
+<li>Search results depend on successful indexing. Unsupported, skipped,
+  or partially processed files may not appear.</li>
+<li>OCR-extracted text should be checked against the original documents
+  or images.</li>
+<li>Email headers and timestamps should be interpreted in the context of
+  their source and possible modifications.</li>
+<li>Mailbox format conversion and migration may alter or omit metadata,
+  folder structures, or other information.</li>
+<li>The application should not be considered a substitute for forensic
+  acquisition, write-blocking, or independent evidence validation.</li>
+<li>Its reports and exported evidence do not automatically establish
+  legal admissibility.</li>
+</ul>
+<p>The vendor describes the application as reading original mailbox files
+without modifying them and maintaining indexes and exported files in a
+local case workspace. This behavior should be independently verified
+before relying on the application in a formal forensic examination.</p>
+<p>Investigators should preserve original evidence, maintain acquisition
+documentation and chain-of-custody records, independently verify
+important hash values, and validate significant findings against the
+original evidence.</p>
+<h4 id="system-requirements-and-licensing">System Requirements and Licensing</h4>
+<p>The documented application specifications include:</p>
+<ul>
+<li>Operating system: Windows 10 and Windows 11.</li>
+<li>Architecture: 64-bit Windows.</li>
+<li>Application version: 1.0.</li>
+<li>Separate Full and Demo installers.</li>
+<li>Evaluation edition available upon request.</li>
+</ul>
+<p>Features, supported formats, and export capabilities depend on the
+installed edition and license.</p>
+<h3 id="other-products">Other Products</h3>
+<p>WholeClear also develops commercial applications for:</p>
+<ul>
+<li>Email conversion and mailbox migration.</li>
+<li>PST and OST management and recovery.</li>
+<li>EML, MSG, MBOX, and NSF processing.</li>
+<li>Microsoft 365 and IMAP mailbox migration.</li>
+<li>Email backup and data extraction.</li>
+<li>Contact management and duplicate removal.</li>
+</ul>
+<p>When using conversion, recovery, or migration applications in forensic
+workflows, investigators should assess whether the operations preserve
+original message content, headers, timestamps, attachments, and mailbox
+structures.</p>
+<h2 id="external-links">External Links</h2>
+<ul>
+<li><a href="https://www.wholeclear.com/">WholeClear Official Website</a></li>
+<li><a href="https://www.wholeclear.com/investigator/">WholeClear Investigator</a></li>
+<li><a href="https://www.wholeclear.com/investigator/help/">WholeClear Investigator User Guide</a></li>
+</ul>
+
+
+
+
+
+
+
+  
+  
+
+
+
+
+
+
+                
+              </article>
+            </div>
+          
+          
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+        </div>
+        
+      </main>
+      
+        <footer class="md-footer">
+  
+  <div class="md-footer-meta md-typeset">
+    <div class="md-footer-meta__inner md-grid">
+      <div class="md-copyright">
+  
+  
+    Made with
+    <a href="https://squidfunk.github.io/mkdocs-material/" target="_blank" rel="noopener">
+      Material for MkDocs
+    </a>
+  
+</div>
+      
+    </div>
+  </div>
+</footer>
+      
+    </div>
+    <div class="md-dialog" data-md-component="dialog">
+      <div class="md-dialog__inner md-typeset"></div>
+    </div>
+    
+    
+    
+      
+      
+      <script id="__config" type="application/json">{"annotate": null, "base": "..", "features": ["navigation.tabs", "navigation.sections"], "search": "../assets/javascripts/workers/search.a7633da7.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
+    
+    
+      <script src="../assets/javascripts/bundle.a5f9d56c.min.js"></script>
+      
+    
+  </body>
+</html>
